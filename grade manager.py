@@ -33,7 +33,7 @@ class GradeManager:
             self.connection.commit()
             print(f"✓ Student '{name}' added successfully!")
         except Error as err:
-            print(f"Error adding student: {err}")
+            print(f"Error adding students: {err}")
     
     def add_grade(self, student_id, subject_id, marks):
         """Add a grade for a student in a subject"""
